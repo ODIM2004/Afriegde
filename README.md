@@ -83,3 +83,53 @@ Running AgriEdge means standing up two things locally: the **Ollama** inference 
 ```bash
    set OLLAMA_ORIGINS="*" && ollama serve
 ```
+ **Mac / Linux (Terminal):**
+ 
+```bash
+   OLLAMA_ORIGINS="*" ollama serve
+```
+ 
+   Leave this terminal window open — this is your offline AI server.
+ 
+### Step 2 — Start the AgriEdge Terminal (React)
+ 
+1. Clone this repository.
+2. Navigate into the project directory:
+```bash
+   cd agriedge-terminal
+```
+ 
+3. Install dependencies:
+```bash
+   npm install
+```
+ 
+4. Start the development server:
+```bash
+   npm run dev
+```
+ 
+## 🧪 The Offline Test
+ 
+Once both servers are running, turn off your computer's Wi-Fi. Open the app in your browser and run a diagnosis. You'll watch the local Gemma engine analyze the crop data completely offline, in real time.
+ 
+## 🧰 Tech Stack
+ 
+| Layer | Technology |
+|---|---|
+| Frontend | React, Tailwind CSS |
+| Local AI Engine | Google Gemma `gemma4:e4b`, served via Ollama |
+| Local Storage | IndexedDB / LocalStorage |
+ 
+## 👤 Author
+ 
+Built by **Odim** — Final-year Computer Science student, Chukwuemeka Odumegwu Ojukwu University.
+ 
+## 📄 License
+ 
+Unlicensed for now. If this project moves beyond the hackathon, add a `LICENSE` file (MIT is the common default for projects like this).
+ 
+## 🙏 Acknowledgments
+ 
+Built with ❤️ for the future of African agriculture.
+ 
